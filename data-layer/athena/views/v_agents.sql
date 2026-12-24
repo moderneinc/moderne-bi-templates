@@ -2,7 +2,7 @@
 --
 -- The session_* columns cover the whole conversation so far, so a resumed chat repeats what its
 -- earlier rows already counted. Take the highest value per session_id instead of adding them up.
--- The initial prompt (agentPrompt) is left out on purpose, because it can hold sensitive text.
+-- The initial prompt (agentPrompt) is left out because it can hold sensitive text.
 
 CREATE OR REPLACE VIEW v_agents AS
 SELECT
