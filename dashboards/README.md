@@ -9,7 +9,7 @@ They all read the same source, the wide `traces` table the [data layer](../data-
 | Tool | What it is | Where |
 |------|------------|-------|
 | Jupyter | One notebook per report, running on bundled sample CSVs. It's the quickest way to see a chart, and needs no cloud access. | [`jupyter/`](jupyter/) |
-| QuickSight | The reports in Amazon QuickSight, built on `traces` and packaged as an importable asset bundle: one analysis covering all ten reports, backed by SPICE datasets. | [`quicksight/`](quicksight/) |
+| QuickSight | The reports in Amazon QuickSight, built on `traces` and packaged as an importable asset bundle: one analysis covering every report except Agent Usage Trend, backed by SPICE datasets. | [`quicksight/`](quicksight/) |
 | Tableau | Tableau workbooks built on `traces`. | [`tableau/`](tableau/) |
 | Power BI | Power BI reports built on `traces`. | [`powerbi/`](powerbi/) |
 

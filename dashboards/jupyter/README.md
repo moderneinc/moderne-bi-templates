@@ -14,6 +14,7 @@ There's one notebook per report, and each one draws a single report's chart from
 | [top-users.ipynb](top-users.ipynb) | User engagement |
 | [top-recipes-with-commits.ipynb](top-recipes-with-commits.ipynb) | Recipes producing commits |
 | [security-recipe-run-trend.ipynb](security-recipe-run-trend.ipynb) | Security remediation trend |
+| [agent-usage-trend.ipynb](agent-usage-trend.ipynb) | Coding agent usage |
 
 Each notebook goes with the query and docs for its report under [`../../reports/<report>/`](../../reports).
 
