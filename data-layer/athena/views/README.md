@@ -18,6 +18,7 @@ The `traces` columns are already typed, so the views don't cast anything. They o
 | [`v_builds`](v_builds.sql) | build-bearing (`build,run,apply,add,commit,publish`) | one row per trace; use `COUNT(DISTINCT buildid)` to count a build once | build health, build tool distribution |
 | [`v_publish`](v_publish.sql) | `publish` | one row per LST publication | mass-ingest volume |
 | [`v_mcp`](v_mcp.sql) | `mcp` | one row per MCP tool call | MCP / agent tool usage |
+| [`v_agents`](v_agents.sql) | `agent` | one row per launch of `mod <agent> chat`; messages and tokens are totals for the whole `session_id` | agent adoption, tokens per chat |
 | [`v_sync`](v_sync.sql) | `sync` | one row per repo sync | clone and LST-download analysis |
 
 `apply` and `add` are intermediate git stages that aren't much use on their own, so they're folded into the `v_commits` chain. Query `traces` directly if you need them separately.

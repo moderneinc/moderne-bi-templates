@@ -47,6 +47,7 @@ The reports are sorted by the minimum CLI command that produces the data each on
 | [Top Users](reports/top-users/) | User engagement ranking by recipe runs and commits | `mod git commit` |
 | [Top Recipes with Commits](reports/top-recipes-with-commits/) | Recipes that produce real committed code changes | `mod git commit` |
 | [Security Recipe Run Trend](reports/security-recipe-run-trend/) | Monthly security remediation trend: committed fixes, repos, hours | `mod git commit` |
+| [Agent Usage Trend](reports/agent-usage-trend/) | Monthly coding agent usage: chats, unique users, messages, and tokens | `mod <agent> chat` |
 
 ## Getting started
 
